@@ -1,9 +1,13 @@
 # CSCI461 Assignment 1 – Data Analysis Pipeline
 
 Team members:
+
 Mohamed Moamen
+
 Mohamed Salama
+
 Ziad Ahmed
+
 Abdallah Eissa
 
 This project implements a comprehensive data analysis pipeline for the UCI Adult Income dataset. The pipeline includes data ingestion, preprocessing, feature importance analysis, analytics, visualization, and clustering.
